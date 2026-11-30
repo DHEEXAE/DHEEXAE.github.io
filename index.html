@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dheeraj R. | Developer Portfolio</title>
+<meta name="description" content="Portfolio of Dheeraj R., a B.Tech Information Technology student exploring AI, IoT and cybersecurity.">
+<meta property="og:title" content="Dheeraj R. | Developer Portfolio">
+<meta property="og:description" content="B.Tech IT student exploring AI, IoT and cybersecurity. Finalist at HACK AND BEYOND 26’.">
+<meta name="theme-color" content="#05060f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238b5cf6'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'%3EDR%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="intro"><div><b class="grad">DR.</b><i></i></div></div>
+<div class="progress"></div>
+<canvas id="bg"></canvas>
+<div class="glow g1"></div>
+<div class="glow g2"></div>
+
+<header class="nav">
+  <a href="#home" class="logo">DR<span>.</span></a>
+  <button class="menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+  <nav class="links">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#journey">Journey</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- 1. HERO. EDIT: the typing words are at the top of script.js -->
+<section id="home" class="hero">
+  <p class="pill r1"><i></i> Open to learning and opportunities</p>
+  <h1 class="grad r2">Dheeraj R.</h1>
+  <p class="sub r3">B.Tech Information Technology student.<br>Currently exploring <span id="typed" class="typed"></span><span class="cursor">|</span></p>
+  <div class="btns r4">
+    <a class="btn primary" href="#projects">View Projects</a>
+    <a class="btn ghost" href="#contact">Contact Me</a>
+  </div>
+</section>
+
+<!-- Scrolling word strip. EDIT: change the words in BOTH halves -->
+<div class="marquee" aria-hidden="true"><div>
+<span>Python ✦</span><span>Machine Learning ✦</span><span>Artificial Intelligence ✦</span><span>IoT ✦</span><span>Web Development ✦</span><span>Cybersecurity ✦</span>
+<span>Python ✦</span><span>Machine Learning ✦</span><span>Artificial Intelligence ✦</span><span>IoT ✦</span><span>Web Development ✦</span><span>Cybersecurity ✦</span>
+</div></div>
+
+<!-- 2. ABOUT. EDIT: change the paragraph, tags and cards -->
+<section id="about">
+  <h2>About me</h2>
+  <p class="lead">I’m a second-year B.Tech Information Technology student at Jeppiaar Institute of Technology, based in India, with hands-on experience in Python, machine learning and IoT projects. I take part in hackathons, build practical prototypes, and I’m looking for internships and entry-level opportunities where I can apply what I learn to real-world work.</p>
+  <div class="chips">
+    <span class="tag">Location: India</span>
+    <span class="tag">B.Tech IT, 2025–2029</span>
+    <span class="tag">Open to learning and opportunities</span>
+  </div>
+  <div class="stats">
+    <div class="stat spot"><b class="grad" data-count="7">0</b><span>areas I’m exploring</span></div>
+    <div class="stat spot"><b class="grad" data-count="4">0</b><span>featured projects</span></div>
+    <div class="stat spot"><b class="grad" data-count="3">0</b><span>hackathons joined</span></div>
+  </div>
+
+  <h3 class="group">Core strengths</h3>
+  <div class="chips">
+    <span class="tag">Problem Solving</span>
+    <span class="tag">Programming</span>
+    <span class="tag">Project Development</span>
+    <span class="tag">Team Collaboration</span>
+    <span class="tag">Technical Learning</span>
+    <span class="tag">Presentation</span>
+  </div>
+
+  <h3 class="group">Languages</h3>
+  <div class="chips">
+    <span class="tag">Tamil</span>
+    <span class="tag">Hindi</span>
+    <span class="tag">English</span>
+  </div>
+
+  <h3 class="group">Beyond the code</h3>
+  <div class="projects">
+    <article class="project spot">
+      <span class="meta">Content creator</span>
+      <h3>Instagram content page</h3>
+      <!-- EDIT: update these numbers when they change -->
+      <p>I run a personal Instagram content page with 4,100+ followers and about 140K views in the last 30 days.</p>
+      <a class="tag insta" href="https://www.instagram.com/tralalerotralalaaa___" target="_blank" rel="noopener">Visit @tralalerotralalaaa___</a>
+    </article>
+    <article class="project spot">
+      <span class="meta">Brand ambassador</span>
+      <h3>Uncertn (@uncertnn)</h3>
+      <p>Brand ambassador for a US-based premium athleisure brand with 142K+ Instagram followers. I promote it through content, a personal discount code and a link in my bio.</p>
+    </article>
+    <article class="project spot">
+      <span class="meta">Sports</span>
+      <h3>U-19 football player, FC Marina</h3>
+      <p>Football keeps me focused on teamwork, discipline and performing under pressure.</p>
+    </article>
+  </div>
+</section>
+
+<!-- 3. SKILLS. EDIT: each line is one skill. Copy a whole <li> line to add another -->
+<section id="skills">
+  <h2>Skills &amp; technologies</h2>
+  <p class="lead">These are areas I’m exploring and learning. None of them are mastered yet.</p>
+  <ul class="skills">
+    <li><b>Python</b><span>The language behind AI, automation and data.</span></li>
+    <li><b>Machine Learning</b><span>How computers learn patterns from data.</span></li>
+    <li><b>Artificial Intelligence</b><span>How smart systems make decisions.</span></li>
+    <li><b>Internet of Things (IoT)</b><span>How sensors and devices connect and talk.</span></li>
+    <li><b>Web Development</b><span>HTML, CSS and JavaScript, starting with this site.</span></li>
+    <li><b>Software Development</b><span>Planning and writing clean, organised code.</span></li>
+    <li><b>Cybersecurity</b><span>Spotting and preventing digital threats.</span></li>
+  </ul>
+  <h3 class="group">Tools &amp; technologies I’ve worked with</h3>
+  <div class="chips">
+    <span class="tag">Python</span>
+    <span class="tag">Java</span>
+    <span class="tag">C</span>
+    <span class="tag">HTML</span>
+    <span class="tag">CSS</span>
+    <span class="tag">JavaScript</span>
+    <span class="tag">MySQL (basics)</span>
+    <span class="tag">MongoDB (basics)</span>
+    <span class="tag">Machine Learning</span>
+    <span class="tag">Data Science</span>
+    <span class="tag">Isolation Forest</span>
+    <span class="tag">LSTM</span>
+    <span class="tag">Prophet</span>
+    <span class="tag">ESP32</span>
+    <span class="tag">LoRa</span>
+    <span class="tag">MQTT</span>
+    <span class="tag">Wokwi</span>
+    <span class="tag">Git</span>
+    <span class="tag">GitHub</span>
+  </div>
+</section>
+
+<!-- 4. PROJECTS. EDIT: each <article> is one project card. Copy a whole <article> to add more -->
+<section id="projects">
+  <h2>Featured projects</h2>
+  <div class="projects two">
+    <article class="project spot">
+      <span class="meta">Smart India Hackathon 2026 · Hardware · Team XO</span>
+      <h3>Renewable Energy Microgrid Monitoring</h3>
+      <p>An IoT and AI real-time monitoring system for renewable-energy microgrids, built with a six-member team. An ESP32 with voltage, current, temperature and light sensors sends data over LoRa and MQTT, with analytics planned using Isolation Forest, LSTM and Prophet. Demonstrated as a full simulation: ESP32 firmware in Wokwi with a web-based dashboard.</p>
+      <span class="tag">IoT</span><span class="tag">AI</span><span class="tag">ESP32</span><span class="tag">Simulation</span>
+    </article>
+    <article class="project spot">
+      <span class="meta">Concept</span>
+      <h3>Cyber Twin</h3>
+      <p>An AI-powered predictive cybersecurity concept. It watches behaviour patterns to spot risks before they turn into attacks.</p>
+      <span class="tag">AI</span><span class="tag">Cybersecurity</span><span class="tag">Concept</span>
+    </article>
+    <article class="project spot">
+      <span class="meta">Machine learning</span>
+      <h3>AI-Based Disease Detection</h3>
+      <p>An ML-based project that identifies disease patterns from input data, applying core machine-learning concepts from raw data to prediction.</p>
+      <span class="tag">AI</span><span class="tag">Machine Learning</span><span class="tag">Data</span>
+    </article>
+    <article class="project spot">
+      <span class="meta">Safety prototype</span>
+      <h3>Alcohol Detection &amp; Engine Cut-Off System</h3>
+      <p>A safety-focused prototype that detects alcohol presence and automatically triggers an engine cut-off to prevent unsafe vehicle operation.</p>
+      <span class="tag">IoT</span><span class="tag">Safety</span><span class="tag">Hardware</span>
+    </article>
+  </div>
+</section>
+
+<!-- 5. EDUCATION & JOURNEY. EDIT: each line is one step on the timeline -->
+<section id="journey">
+  <h2>Education &amp; journey</h2>
+  <div class="timeline">
+    <div><b>2024–2025</b><p>Class XII (CBSE) at Sri Ram Dayal Khemka Vivekananda Vidyalaya, Thiruvottiyur.</p></div>
+    <div><b>2025</b><p>Started B.Tech Information Technology at Jeppiaar Institute of Technology.</p></div>
+    <div><b>August 2026</b><p>Finalist at HACK AND BEYOND 26’.</p></div>
+    <div><b>Now</b><p>Exploring Python, AI, IoT and cybersecurity, and building this portfolio.</p></div>
+    <div><b>2029</b><p>Expected graduation.</p></div>
+  </div>
+</section>
+
+<!-- 6. ACHIEVEMENTS. EDIT: copy a whole <article> to add another course or event -->
+<section id="achievements">
+  <h2>Achievements</h2>
+  <div class="award spot">
+    <span class="trophy">&#127942;</span>
+    <div>
+      <h3>Finalist: HACK AND BEYOND 26’</h3>
+      <p>17 August 2026, Saveetha School of Engineering</p>
+    </div>
+  </div>
+
+  <h3 class="group">Hackathons</h3>
+  <div class="chips">
+    <span class="tag">Smart India Hackathon 2026 (Hardware)</span>
+    <span class="tag">RIT Hackathon</span>
+    <span class="tag">HACK AND BEYOND 26’</span>
+  </div>
+
+  <h3 class="group">Courses, events &amp; certifications</h3>
+  <div class="projects">
+    <article class="project spot">
+      <img class="cert-badge" src="aws-badge.png" alt="AWS Academy Cloud Foundations badge" onerror="this.remove()">
+      <span class="meta">AWS Academy · Issued 28 Dec 2025 · 20 course hours</span>
+      <h3>AWS Academy Graduate: Cloud Foundations</h3>
+      <p>Training badge for completing the AWS Academy Cloud Foundations course, issued by Amazon Web Services Training and Certification.</p>
+      <span class="tag">AWS Cloud</span><span class="tag">AWS Architecture</span><span class="tag">AWS Core Services</span><span class="tag">AWS Pricing</span><span class="tag">AWS Support</span>
+      <a class="tag" href="https://www.credly.com/go/TJ66KSRX" target="_blank" rel="noopener">Verify digital badge</a>
+    </article>
+    <article class="project spot">
+      <span class="meta">NPTEL, IIT Madras · Jan–Apr 2026</span>
+      <h3>The Joy of Computing using Python</h3>
+      <p>A 12-week course on computational thinking and Python programming.</p>
+    </article>
+    <article class="project spot">
+      <span class="meta">Meenakshi Sundararajan Engineering College</span>
+      <h3>PRANAV 2K26</h3>
+      <p>Participated in 10 events, including Vision Vault, Brainstorm Bureau, Percepta and Electroquest.</p>
+    </article>
+    <article class="project spot">
+      <span class="meta">Infosys Ltd, Mahindra City Campus · 30 Sep 2025</span>
+      <h3>PALS Industry Visit Program</h3>
+      <p>An industry visit to see how a large technology company works.</p>
+    </article>
+    <article class="project spot">
+      <span class="meta">Sairam Institutions · Jan 2024</span>
+      <h3>Sai Tech SST 4.0</h3>
+      <p>Took part in the Young Scientist Project Competition.</p>
+    </article>
+    <article class="project spot">
+      <span class="meta">Government of India · 2023–2024</span>
+      <h3>15 national-level online quizzes</h3>
+      <p>Quizzes run by Indian government ministries and agencies.</p>
+    </article>
+  </div>
+</section>
+
+<!-- 7. CONTACT -->
+<section id="contact">
+  <h2>Contact me</h2>
+  <p class="lead">I’m open to learning, internships and conversations with other developers. Say hello.</p>
+  <div class="btns">
+    <a class="btn primary" href="mailto:dheeraj160807@gmail.com">Send an email</a>
+    <a class="btn ghost" href="https://github.com/DHEEXAE" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn ghost" href="https://www.linkedin.com/in/dheeraj-r-238011381" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</section>
+
+</main>
+
+<!-- 8. FOOTER -->
+<footer>
+  <div class="social">
+    <a href="https://github.com/DHEEXAE" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/dheeraj-r-238011381" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://www.instagram.com/tralalerotralalaaa___" target="_blank" rel="noopener">Instagram</a>
+    <a href="mailto:dheeraj160807@gmail.com">Email</a>
+  </div>
+  <p>&copy; <span id="year">2026</span> Dheeraj R.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
