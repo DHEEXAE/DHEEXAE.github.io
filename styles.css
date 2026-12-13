@@ -106,6 +106,26 @@ a.insta:hover{filter:brightness(1.15)}
 .meta{display:block;font-size:.8rem;color:#9dbcff;margin-bottom:6px}
 .cert-badge{float:right;width:88px;height:auto;margin:0 0 10px 14px;filter:drop-shadow(0 0 14px rgba(139,92,246,.45))}
 
+/* PhishGuard card extras */
+.project--cyber{background:linear-gradient(160deg,rgba(47,123,255,.14),rgba(10,18,40,.72) 45%,rgba(139,92,246,.12));border-color:rgba(100,130,255,.28)}
+.project--cyber:hover{box-shadow:0 16px 50px rgba(47,123,255,.2),0 0 0 1px rgba(139,92,246,.25)}
+.project-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:10px}
+.project-head .meta{margin-bottom:0}
+.project-badge{flex:0 0 auto;font-size:.72rem;font-weight:600;padding:5px 10px;border-radius:99px;color:#dff7ff;background:rgba(47,123,255,.16);border:1px solid rgba(47,123,255,.35);white-space:nowrap}
+.project-title-row{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.project-title-row h3{margin:0;font-size:1.45rem}
+.project-icon{width:46px;height:46px;display:grid;place-items:center;border-radius:14px;background:rgba(47,123,255,.12);border:1px solid rgba(139,92,246,.28);box-shadow:0 0 24px rgba(79,100,255,.18)}
+.project-points{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 4px}
+.project-points span{font-size:.78rem;color:#cfd7ff;padding:6px 10px;border-radius:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1)}
+.project .tags{margin-top:4px}
+.project-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.plink{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:10px;font-size:.86rem;font-weight:600;color:#e8eaf6;border:1px solid var(--line);background:rgba(255,255,255,.03);transition:transform .25s,border-color .25s,box-shadow .25s,background .25s}
+.plink:hover{transform:translateY(-2px);border-color:var(--violet);background:rgba(139,92,246,.1)}
+.plink.primary-link{background:linear-gradient(100deg,rgba(47,123,255,.9),rgba(139,92,246,.9));border-color:transparent;color:#fff;box-shadow:0 8px 24px rgba(79,100,255,.28)}
+.plink.primary-link:hover{box-shadow:0 10px 30px rgba(139,92,246,.38);filter:brightness(1.06)}
+.plink svg{flex:0 0 auto}
+@media(max-width:760px){.project-head{flex-direction:column;align-items:flex-start}.project-title-row h3{font-size:1.3rem}}
+
 /* ---------- JOURNEY ---------- */
 .timeline{position:relative;margin:20px 0 0 8px;padding-left:28px;border-left:2px solid var(--line);display:grid;gap:28px}
 .timeline::before{content:"";position:absolute;left:-2px;top:0;bottom:0;width:2px;background:var(--grad);box-shadow:0 0 12px var(--violet);transform:scaleY(var(--tl,0));transform-origin:top}
